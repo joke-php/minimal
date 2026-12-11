@@ -4,7 +4,7 @@
   "type": "project",
   "require": {
     "php": "^8.5",
-    "voral/joke": "^2.0"
+    "voral/joke": ">=2.2 <3.0"
   },
   "license": "MIT",
   "autoload": {

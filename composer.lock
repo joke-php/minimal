@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "661a3e7fb17e1e5ecc42d02d2b3b0599",
+    "content-hash": "86f573e8911bc072ba37d13a0f043e84",
     "packages": [
         {
             "name": "voral/joke",
-            "version": "2.0.0",
+            "version": "2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/joke-php/joke.git",
-                "reference": "c0e002edebcc325261e709a80bed4144abb56aab"
+                "reference": "712e11043ab54110b02adf4d11362f28a060f230"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/joke-php/joke/zipball/c0e002edebcc325261e709a80bed4144abb56aab",
-                "reference": "c0e002edebcc325261e709a80bed4144abb56aab",
+                "url": "https://api.github.com/repos/joke-php/joke/zipball/712e11043ab54110b02adf4d11362f28a060f230",
+                "reference": "712e11043ab54110b02adf4d11362f28a060f230",
                 "shasum": ""
             },
             "require": {
@@ -53,9 +53,9 @@
             "description": "A minimal PHP microframework with manual routing and dependency injection container.",
             "support": {
                 "issues": "https://github.com/joke-php/joke/issues",
-                "source": "https://github.com/joke-php/joke/tree/v2.0.0"
+                "source": "https://github.com/joke-php/joke/tree/v2.2.0"
             },
-            "time": "2026-10-15T06:45:07+00:00"
+            "time": "2026-12-11T06:55:25+00:00"
         }
     ],
     "packages-dev": [],
