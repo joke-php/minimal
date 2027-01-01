@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "voral/joke",
-            "version": "2.2.0",
+            "version": "2.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/joke-php/joke.git",
-                "reference": "712e11043ab54110b02adf4d11362f28a060f230"
+                "reference": "959ea945058ed3d1fd84ef71946c2ffd2384a175"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/joke-php/joke/zipball/712e11043ab54110b02adf4d11362f28a060f230",
-                "reference": "712e11043ab54110b02adf4d11362f28a060f230",
+                "url": "https://api.github.com/repos/joke-php/joke/zipball/959ea945058ed3d1fd84ef71946c2ffd2384a175",
+                "reference": "959ea945058ed3d1fd84ef71946c2ffd2384a175",
                 "shasum": ""
             },
             "require": {
@@ -53,9 +53,9 @@
             "description": "A minimal PHP microframework with manual routing and dependency injection container.",
             "support": {
                 "issues": "https://github.com/joke-php/joke/issues",
-                "source": "https://github.com/joke-php/joke/tree/v2.2.0"
+                "source": "https://github.com/joke-php/joke/tree/v2.2.2"
             },
-            "time": "2026-12-11T06:55:25+00:00"
+            "time": "2026-12-25T06:39:35+00:00"
         }
     ],
     "packages-dev": [],
